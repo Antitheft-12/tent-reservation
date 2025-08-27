@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Luxury Tents – Bunduz</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+<header class="header"><div class="container nav">
+  <div class="nav__brand">bunduz</div>
+  <nav class="nav__links"><a href="index.html">Home</a><a href="#">Safari</a><a class="active" href="tents.html">Camping</a></nav>
+  <div class="nav__cta"><a class="btn btn--ghost" href="#">Sign in</a><a class="btn btn--solid" href="reserve.html">Plan your trip</a></div>
+</div></header>
+
+<main class="container section detail">
+  <div class="detail__main">
+    <h1>Luxury Tents</h1>
+    <p>Merging the beauty of outdoors with five-star comforts.</p>
+    <div class="gallery">
+      <img src="assets/img/g1.jpg" alt=""><img src="assets/img/g2.jpg" alt="">
+      <img src="assets/img/g3.jpg" alt=""><img src="assets/img/g4.jpg" alt="">
+    </div>
+    <h2>About this Property</h2>
+    <p>These spacious and elegantly furnished tents come equipped with cozy beds, private bathrooms, and thoughtful touches that ensure a premium outdoor experience…</p>
+  </div>
+
+  <aside class="detail__side sticky">
+    <div class="panel">
+      <h3>Confirm Reservation</h3>
+      <form class="form" id="reserveForm">
+        <label>Camps <input name="camp" value="Luxury Tents" readonly></label>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px">
+          <label>Check-in <input type="date" name="checkin" required></label>
+          <label>Check-out <input type="date" name="checkout" required></label>
+        </div>
+        <label>Tents Availability
+          <select name="num_tents"><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option></select>
+        </label>
+        <label>Guests
+          <select name="num_guests"><option>1</option><option selected>2</option><option>3</option><option>4</option></select>
+        </label>
+        <div class="total"><span>Total</span><strong id="total">KES 0.00</strong></div>
+
+        <h4>Primary Guest</h4>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px">
+          <label>Full Name <input type="text" name="guest_name" required></label>
+          <label>Email <input type="email" name="guest_email" required></label>
+        </div>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px">
+          <label>Phone <input type="tel" name="guest_phone"></label>
+          <label>ID/Passport <input type="text" name="guest_id"></label>
+        </div>
+        <button class="btn btn--solid" type="submit">Reserve</button>
+      </form>
+    </div>
+  </aside>
+</main>
+
+<footer class="ft">
+  <!-- Optional decorative strip -->
+  <div class="ft-strip" aria-hidden="true"></div>
+
+  <div class="ft-wrap">
+    <!-- Brand + socials -->
+    <div class="ft-col">
+      <div class="ft-brand">
+        <div class="ft-logo">
+          <span class="ft-logo-mark">bunduz</span>
+          <span class="ft-logo-sub">SAFARI & CAMPS</span>
+        </div>
+      </div>
+      <nav class="ft-social" aria-label="Social media">
+        <a href="#" aria-label="Instagram" title="Instagram">
+          <!-- instagram icon -->
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm0 2a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3H7zm5 3.5a5.5 5.5 0 1 1 0 11 5.5 5.5 0 0 1 0-11zm0 2a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7zM18 6.5a1 1 0 1 1 0 2 1 1 0 0 1 0-2z"/></svg>
+        </a>
+        <a href="#" aria-label="X" title="X">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M3 3h3l5.5 7.5L17 3h4l-7 9 7 9h-3l-5.5-7.5L7 21H3l7-9z"/></svg>
+        </a>
+        <a href="#" aria-label="Facebook" title="Facebook">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M13 22v-8h3l1-4h-4V7.5A1.5 1.5 0 0 1 14.5 6H17V2h-3a5 5 0 0 0-5 5v3H6v4h3v8h4z"/></svg>
+        </a>
+        <a href="#" aria-label="YouTube" title="YouTube">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M23 7.5a4 4 0 0 0-2.8-2.8C18.5 4 12 4 12 4s-6.5 0-8.2.7A4 4 0 0 0 1 7.5 41 41 0 0 0 1 12a41 41 0 0 0 1 4.5 4 4 0 0 0 2.8 2.8C5.5 20 12 20 12 20s6.5 0 8.2-.7A4 4 0 0 0 23 16.5 41 41 0 0 0 24 12a41 41 0 0 0-1-4.5zM10 15.5V8.5l6 3.5-6 3.5z"/></svg>
+        </a>
+      </nav>
+    </div>
+
+    <!-- Column: Safari -->
+    <div class="ft-col">
+      <h4 class="ft-title">Safari</h4>
+      <ul class="ft-list">
+        <li><a href="#">Overland Trucks</a></li>
+        <li><a href="#">Wild Camping</a></li>
+        <li><a href="#">Field School</a></li>
+        <li><a href="#">Corporate Safaris</a></li>
+        <li><a href="#">Kenya To South Africa</a></li>
+      </ul>
+    </div>
+
+    <!-- Column: Camps -->
+    <div class="ft-col">
+      <h4 class="ft-title">Camps</h4>
+      <ul class="ft-list">
+        <li><a href="#">Pap’s Cabin House</a></li>
+        <li><a href="tents.html">Luxury Tents</a></li>
+        <li><a href="#">Grounds</a></li>
+        <li><a href="#">Glamping</a></li>
+        <li><a href="#">Restaurant</a></li>
+        <li><a href="#">Activities</a></li>
+      </ul>
+    </div>
+
+    <!-- Column: Location -->
+    <div class="ft-col">
+      <h4 class="ft-title">Location</h4>
+      <div class="ft-map">
+        <!-- Replace src with your map embed if you have one -->
+        <iframe title="Bunduz location map" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+          src="https://www.openstreetmap.org/export/embed.html?bbox=36.76%2C-1.45%2C36.9%2C-1.3&layer=mapnik"
+        ></iframe>
+      </div>
+      <address class="ft-address">
+        Address: Champagne Ridge, Kajiado, Kenya<br>
+        Email: <a href="mailto:info@bunduz.com">info@bunduz.com</a><br>
+        Tel: <a href="tel:+254757100200">+254 757 100 200</a>
+      </address>
+    </div>
+  </div>
+
+  <div class="ft-bottom">
+    <p>© <span id="ft-year"></span> Bunduz Safari & Camps · All rights reserved</p>
+  </div>
+</footer>
+<script src="assets/js/app.js"></script>
+</body>
+</html>
+
